@@ -1,0 +1,2 @@
+company_name,nse_symbol,bse_symbol,isin,exchange,board_type,industry,opening_date,closing_date,allotment_date,listing_date,price_band_min,price_band_max,issue_price,lot_size,issue_size_cr,fresh_issue_cr,ofs_amount_cr,registrar,status
+Sample Manual IPO Ltd,SAMPLEIPO,,INE000A01011,NSE,MAINBOARD,Technology,2026-12-20,2026-12-23,2026-12-24,2026-12-28,100,105,,140,250.0,200.0,50.0,Link Intime India Pvt Ltd,UPCOMING
